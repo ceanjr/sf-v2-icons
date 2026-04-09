@@ -10,12 +10,12 @@
     </clipPath>
     <g clip-path="url(#a)">
       <circle cx="36" cy="40" r="18" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="4,4"/>
-      <polygon points="36,24 39,33 48,33 41,39 44,48 36,43 28,48 31,39 24,33 33,33" fill="#fff" stroke="#000" stroke-width="2"/>
-      <circle cx="24" cy="26" r="3" fill="#fff" stroke="#000" stroke-width="1.5"/>
-      <circle cx="48" cy="54" r="3" fill="#fff" stroke="#000" stroke-width="1.5"/>
+      <polygon points="36,24 39,33 48,33 41,39 44,48 36,43 28,48 31,39 24,33 33,33" fill="#fff" stroke="#c8ccd8" stroke-width="2"/>
+      <circle cx="24" cy="26" r="3" fill="#fff" stroke="#c8ccd8" stroke-width="1.5"/>
+      <circle cx="48" cy="54" r="3" fill="#fff" stroke="#c8ccd8" stroke-width="1.5"/>
     </g>
   </g>
   
-  <path fill="none" stroke="#000" stroke-width="2" 
+  <path fill="none" stroke="#c8ccd8" stroke-width="2" 
         d="M63.354 55.1546997v-36l-31.177-18-31.177 18v36l31.177 18z"/>
 </svg>

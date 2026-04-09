@@ -9,12 +9,12 @@
       <path d="M4.823 22.5v36L36 76.5l31.177-18v-36L36 4.5Z" clip-rule="nonzero"/>
     </clipPath>
     <g clip-path="url(#a)">
-      <path d="M22 34 L36 22 L50 34 L45 38 L36 30 L27 38 Z" fill="#fff" stroke="#000" stroke-width="2"/>
-      <path d="M22 44 L36 32 L50 44 L45 48 L36 40 L27 48 Z" fill="#fff" stroke="#000" stroke-width="2"/>
-      <path d="M22 54 L36 42 L50 54 L45 58 L36 50 L27 58 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+      <path d="M22 34 L36 22 L50 34 L45 38 L36 30 L27 38 Z" fill="#fff" stroke="#c8ccd8" stroke-width="2"/>
+      <path d="M22 44 L36 32 L50 44 L45 48 L36 40 L27 48 Z" fill="#fff" stroke="#c8ccd8" stroke-width="2"/>
+      <path d="M22 54 L36 42 L50 54 L45 58 L36 50 L27 58 Z" fill="#fff" stroke="#c8ccd8" stroke-width="2"/>
     </g>
   </g>
   
-  <path fill="none" stroke="#000" stroke-width="2" 
+  <path fill="none" stroke="#c8ccd8" stroke-width="2" 
         d="M63.354 55.1546997v-36l-31.177-18-31.177 18v36l31.177 18z"/>
 </svg>
