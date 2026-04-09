@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" 
+     fill-rule="evenodd" stroke-miterlimit="10" clip-rule="evenodd" 
+     viewBox="0 0 64.353996 74.309402" xml:space="preserve">
+  
+  <path fill="#3f7faa" fill-rule="nonzero" d="M63.354 55.1546997v-36l-31.177-18-31.177 18v36l31.177 18z" opacity=".3"/>
+  
+  <g transform="translate(-3.8229 -3.3453003)">
+    <clipPath id="a">
+      <path d="M4.823 22.5v36L36 76.5l31.177-18v-36L36 4.5Z" clip-rule="nonzero"/>
+    </clipPath>
+    <g clip-path="url(#a)">
+      <path d="M24 24 L48 24 L48 38 C48 50 36 60 36 60 C36 60 24 50 24 38 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+      <path d="M28 30 L44 46" fill="none" stroke="#3f7faa" stroke-width="3"/>
+      <path d="M42 30 L32 40" fill="none" stroke="#3f7faa" stroke-width="3"/>
+    </g>
+  </g>
+  
+  <path fill="none" stroke="#000" stroke-width="2" 
+        d="M63.354 55.1546997v-36l-31.177-18-31.177 18v36l31.177 18z"/>
+</svg>
